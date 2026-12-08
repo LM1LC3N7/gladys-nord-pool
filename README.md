@@ -54,3 +54,5 @@ builds the multi-arch image on GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+Nord Pool and its logo are trademarks of Nord Pool AS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Nord Pool AS.

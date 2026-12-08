@@ -4,7 +4,7 @@
 les **prix de l'électricité du lendemain** (day-ahead) du marché Nord Pool :
 22 zones de marché de la France à la Finlande, lues depuis le portail public
 de [data.nordpoolgroup.com](https://data.nordpoolgroup.com/auction/day-ahead/prices),
-sans aucun compte. Nord Pool est une marque de Nord Pool AS.
+sans aucun compte.
 
 ## Ce que vous obtenez
 
@@ -125,3 +125,5 @@ le prix actuel de chaque zone.
 L'intégration ne parle qu'au portail de données Nord Pool, avec une requête
 qui ne porte que la date, les zones et la devise. Rien de votre maison ne
 quitte Gladys.
+
+Nord Pool et son logo sont des marques de Nord Pool AS. Cette intégration est non officielle, sans lien avec Nord Pool AS ni approuvée par Nord Pool AS.

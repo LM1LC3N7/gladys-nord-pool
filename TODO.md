@@ -25,3 +25,7 @@
 - The maintainer's list of integration ideas, by priority:
   <https://gist.github.com/Pierre-Gilles/9c4ba77a0faa47c4ea67c74351db9094>
   (Nord Pool is #34, P1).
+
+## Decisions
+
+- Logo/trademark (2026-12-08): official logo from the header of https://www.nordpoolgroup.com/en/ (new-logo.png, southeast corner); Nord Pool AS read in https://www.nordpoolgroup.com/en/About-us/Terms-and-conditions-for-use/ (no logo rule; no THIRD_PARTY_NOTICES.md in this repo).

@@ -4,7 +4,7 @@
 **day-ahead electricity prices** of the Nord Pool market into Gladys: 22
 bidding zones from France to Finland, read from the public data portal behind
 [data.nordpoolgroup.com](https://data.nordpoolgroup.com/auction/day-ahead/prices),
-without any account. Nord Pool is a trademark of Nord Pool AS.
+without any account.
 
 ## What you get
 
@@ -116,3 +116,5 @@ current price of every area.
 The integration only talks to the Nord Pool data portal, with a request that
 carries nothing but the date, the areas and the currency. Nothing of your
 home leaves Gladys.
+
+Nord Pool and its logo are trademarks of Nord Pool AS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Nord Pool AS.
