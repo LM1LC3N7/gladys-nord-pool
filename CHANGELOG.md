@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Nord Pool (with its trademark notice)
@@ -67,7 +69,8 @@ the notes of the version's GitHub Release.
   area with the supplier margin, a monthly subscription and VAT.
 - "Read the prices now" button.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-nord-pool/compare/v1.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-nord-pool/compare/v1.1.4...HEAD
+[1.1.4]: https://github.com/LM1LC3N7/gladys-nord-pool/compare/v1.1.3...v1.1.4
 [1.1.3]: https://github.com/LM1LC3N7/gladys-nord-pool/compare/v1.1.2...v1.1.3
 [1.1.2]: https://github.com/LM1LC3N7/gladys-nord-pool/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/LM1LC3N7/gladys-nord-pool/compare/v1.1.0...v1.1.1
